@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Payment_App.Tests/Payment_App.Tests.csproj" />
+  <Project Path="Payment_App/Payment_App.csproj" />
+</Solution>
